@@ -14,6 +14,14 @@ The first commit was made on May 2 2020 and it has been in fairly active develop
 * Editor Suite
 * Custom types optimised for use with the engine
 
+## Third party libraries
+* [GLEW](http://glew.sourceforge.net/) - OpenGL
+* [GLAD](https://github.com/Dav1dde/glad) - OpenGL
+* [Box2D](https://box2d.org/) - Physics
+* [SFML](https://www.sfml-dev.org/download.php) (Being phased out from the engine currently)
+* [DearImGui](https://github.com/ocornut/imgui) - Editor GUI
+* [JSON For Modern C++](https://github.com/nlohmann/json) - JSON Reading/Writing
+
 ## Some examples
 *Visual Scripting*
 ![Visual Scripting](https://i.imgur.com/O4BpazS.png)
